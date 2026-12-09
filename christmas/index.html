@@ -370,8 +370,8 @@ ul.q{padding-left:20px}.md table{font-size:14px}.md h3.post-h1{font-size:26px;ma
 <section id="checks"><div class="k">Checks and measurement</div><h2>Fix the tracking first</h2><p class="lead">Black Friday showed we can't see email in GA, bot traffic inflates sessions, and Google Shopping orders fell from 107 to 45.</p>
 <h3>Before the first send (Thu 10 Dec)</h3><ul class="chk"><li><label><input type="checkbox" data-k="t0"><span>UTM tags on every Salesfire email link (utm_source=salesfire, utm_medium=email, utm_campaign=xmas26_&lt;send&gt;)</span></label></li><li><label><input type="checkbox" data-k="t1"><span>UTM tags on every Meta ad and organic social link</span></label></li><li><label><input type="checkbox" data-k="t2"><span>Delivery dates in the site banner, on product pages and at checkout</span></label></li><li><label><input type="checkbox" data-k="t3"><span>Gift links filtered to in-stock products only</span></label></li><li><label><input type="checkbox" data-k="t4"><span>Google Shopping feed and Merchant Center checked for disapprovals</span></label></li><li><label><input type="checkbox" data-k="t5"><span>Gift card added to the Shopping feed</span></label></li></ul>
 <h3>What we report each Monday</h3><table class=""><tr><th>Measure</th><th>Where</th><th>Target</th></tr><tr><td>Revenue and orders, week vs same week 2025</td><td>Shopify + GA (UK)</td><td>Beat 2025 each week</td></tr><tr><td>Gift cards sold and value</td><td>Shopify</td><td>100+ by 10 Jan</td></tr><tr><td>Gift guide page visits and sales</td><td>GA landing pages</td><td>Track from 8 Dec</td></tr><tr><td>Email revenue</td><td>GA (with UTMs) + Salesfire</td><td>Both figures, side by side</td></tr><tr><td>Gift search clicks</td><td>Search Console, queries containing "gift"</td><td>From 0 to 50+</td></tr><tr><td>Gift card redemptions in January</td><td>Shopify</td><td>Track from 26 Dec</td></tr></table></section>
-<section id="blog"><div class="k">Blog post</div><h2>Motorbike gifts: research and the post</h2><div class="md blog"><p>The post targets "motorbike gifts", the biggest gift search in the UK for this audience, and is written so Google's AI answers and chat assistants can quote it. Everything under "The post" can be copied straight into Shopify.</p>
-<h3>What the search data says</h3>
+<section id="blog"><div class="k">Blog post</div><h2>Motorbike gifts: research and the post</h2><div class="md blog"><p>The post targets "motorbike gifts", the biggest gift search in the UK for this audience, and is written so Google's AI answers and chat assistants can quote it. The post is saved in Shopify, hidden. The full text is under "The post" below.</p>
+<h3>What the search data says (research from Tue 8 Dec)</h3>
 <p>Searches for motorbike gifts are three to five times higher in December than the yearly average. Figures are UK Google searches per month from DataForSEO, pulled 8 Dec 2026.</p>
 <table>
 <thead>
@@ -445,6 +445,7 @@ ul.q{padding-left:20px}.md table{font-size:14px}.md h3.post-h1{font-size:26px;ma
 <li><strong>Heated grips and cleaning kits peak in December too.</strong> Neither made the final post. Heated grips sold 3 units in November and the Muc-Off Ultimate kit was pre-order.</li>
 <li><strong>Google's AI answer for "gifts for motorcyclists"</strong> groups gifts by type, quotes prices, and asks how the person rides and what the budget is. The post is built the same way so it can be quoted.</li>
 <li><strong>Google's "People also ask"</strong> includes "What to get a motorcyclist for Christmas?" and "What do you gift a biker?". Both are answered word for word in the FAQ.</li>
+<li><strong>Products in this research are not all in the post.</strong> Heated grips and the Muc-Off Ultimate kit appear here because people search for them, not because they are in the final gift list.</li>
 <li><strong>AI assistants</strong> get the most questions on "motorcycle accessories", "heated grips", "gifts for bikers" and "motorcycle gifts" (DataForSEO AI search volume).</li>
 </ul>
 <p>A new post is unlikely to rank high on Google before Christmas this year. It still earns its place now as the landing page for emails and ads, and it will be in position for next year.</p>
@@ -969,68 +970,13 @@ Enter the code at checkout.</p>
 <li>The last order date, once the warehouse confirms it</li>
 <li>A redirect from last year's "Pyramid's Christmas List" collection</li>
 </ul>
-<h3>The original phase plan</h3>
-<p>The site changes four times, once per phase, and each change is a banner, a homepage hero and the order of one collection. Nothing here needs new development beyond Shopify's own gift card product.</p>
-<h3>What needs to be in place (by Thu 10 Dec)</h3>
-<table>
-<thead>
-<tr>
-<th>Item</th>
-<th>What it is</th>
-<th>Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Gift card product</td>
-<td>Already live at /products/gift-card, at £10, £25, £50 and £100</td>
-<td>It has its own orange artwork. Check it's excluded from discount codes and that site search finds it</td>
-</tr>
-<tr>
-<td>"Motorbike Gifts" collection</td>
-<td>Built and hidden at /collections/motorbike-gifts, with the gift card and 7 gifts</td>
-<td>Named for the search term. Pyramid's Christmas List (2025) and two Stocking Fillers collections are already live, so decide whether to keep, merge or redirect them</td>
-</tr>
-<tr>
-<td>"Gifts for any rider" collection</td>
-<td>Universal-fit gifts that need no bike details</td>
-<td>Start with the 7 in the blog post, grow to 10 to 12</td>
-</tr>
-<tr>
-<td>Blog post</td>
-<td>/blogs/news/motorbike-gifts</td>
-<td>Built and hidden in Shopify. Copy is in the Blog post tab</td>
-</tr>
-<tr>
-<td>Menu link</td>
-<td>"Gifts" in the main menu, first or last position</td>
-<td>Links to the Motorbike Gifts collection</td>
-</tr>
-</tbody>
-</table>
-<h3>Motorbike Gifts collection layout</h3>
-<p>The gift card goes first, because it's the answer for anyone unsure.</p>
-<ol>
-<li>Pyramid gift card</li>
-<li>Gifts for any rider, cheapest first (cloths, helmet care kit, chain care kit, cleaning kit, disc lock, clip-on visor)</li>
-<li>Extenda Fenda</li>
-<li>Heated grips</li>
-<li>Tank pads</li>
-<li>Seat cowls</li>
-<li>Huggers</li>
-<li>Fly screens</li>
-<li>Heated seats and belly pans</li>
-</ol>
-<p>Collection intro copy:</p>
-<blockquote>
-<p><strong>Motorbike gifts, from £5.99.</strong> Gifts for the motorcyclist in your life. Even if it's you. Choose the bike to see what fits, or pick a gift that suits any rider. Not sure? A gift card always fits.</p>
-</blockquote>
 <h3>What changes in each phase</h3>
+<p>The gifts page stays as built. What changes through the campaign is the top banner, the homepage hero and a few supporting lines. None of the changes in this table has been made yet.</p>
 <table>
 <thead>
 <tr>
 <th>Where</th>
-<th>Gift it (8 to 14 Dec)</th>
+<th>Gift it (10 to 14 Dec)</th>
 <th>Last calls (15 to 21 Dec)</th>
 <th>Instant gifts (22 to 25 Dec)</th>
 <th>Treat your bike (26 Dec to 10 Jan)</th>
@@ -1059,10 +1005,10 @@ Enter the code at checkout.</p>
 <td>How to use a gift card</td>
 </tr>
 <tr>
-<td>Collection order</td>
-<td>As above</td>
-<td>In-stock items first, gift card first</td>
-<td>Gift card only at the top, products below</td>
+<td>Gifts page rows</td>
+<td>As built</td>
+<td>Check stock and swap out anything that is no longer in stock</td>
+<td>Move the gift card to the front of Top gift picks</td>
 <td>Best sellers first, gift card last</td>
 </tr>
 <tr>
@@ -1081,7 +1027,7 @@ Enter the code at checkout.</p>
 </tr>
 <tr>
 <td>Search</td>
-<td>"gift", "gift card", "voucher", "present" and "christmas" all redirect to the Motorbike Gifts collection</td>
+<td>"gift", "gift card", "voucher", "present" and "christmas" all redirect to the gifts page</td>
 <td>Same</td>
 <td>Redirect to the gift card</td>
 <td>Same as phase 1</td>
@@ -1089,28 +1035,30 @@ Enter the code at checkout.</p>
 </tbody>
 </table>
 <h3>Small things that lift sales</h3>
+<p>None of these is built yet.</p>
 <ul>
-<li><strong>Bike finder on the gift collection.</strong> Put the Year, Make, Model selector at the top of the Motorbike Gifts collection, with the line "Choose the bike. See what fits."</li>
-<li><strong>Stock badge.</strong> Show "In stock, arrives before Christmas" on in-stock products until 21 Dec. Out-of-stock items can take up to 4 weeks, so hide them from the gift collection.</li>
+<li><strong>Stock badge.</strong> Show "In stock, arrives before Christmas" on in-stock products until 21 Dec.</li>
 <li><strong>Gift card on every product page.</strong> A small line under Add to cart: "Not sure it fits? Give a gift card."</li>
-<li><strong>Pairings.</strong> On Extenda Fenda and hugger pages, suggest the fitting kit (£5.99). On cleaning kits, suggest the microfibre cloths.</li>
+<li><strong>Pairings.</strong> On Extenda Fenda and hugger pages, suggest the fitting kit (£5.99). On the Muc-Off kits, suggest the microfibre cloths.</li>
 <li><strong>Delivery page.</strong> Add the Christmas dates to the top of the shipping policy page, since buyers check it.</li>
-<li><strong>Google Shopping.</strong> Add the gift card and the gift collection products to the feed with "gift" in the title where it reads naturally. Shopping orders more than halved over Black Friday, so check Merchant Center for disapprovals first.</li>
+<li><strong>Menu link.</strong> Add "Gifts" to the main menu, linking to the gifts page.</li>
+<li><strong>Google Shopping.</strong> Add the gift card and the Top Gift Picks products to the feed with "gift" in the title where it reads naturally. Shopping orders more than halved over Black Friday, so check Merchant Center for disapprovals first.</li>
 </ul>
 <h3>Switch-over checklist</h3>
 <ul>
-<li class="cbx"><label><input type="checkbox" data-k="s1"><span>Wed 9 Dec, after sign-off: publish the collection and blog post, add the menu link, banner and hero for phase 1</span></label></li>
-<li class="cbx"><label><input type="checkbox" data-k="s2"><span>Tue 15 Dec, morning: banner and hero for phase 2, in-stock sort</span></label></li>
+<li class="cbx"><label><input type="checkbox" data-k="s1"><span>After sign-off: publish the blog post, add the menu link, and put up the banner and hero for phase 1</span></label></li>
+<li class="cbx"><label><input type="checkbox" data-k="s2"><span>Tue 15 Dec, morning: banner and hero for phase 2, and a stock check on the gift rows</span></label></li>
 <li class="cbx"><label><input type="checkbox" data-k="s3"><span>Mon 21 Dec, after the cut-off time: banner and hero for phase 3, remove the delivery line from product pages</span></label></li>
 <li class="cbx"><label><input type="checkbox" data-k="s4"><span>Sat 26 Dec, morning: banner and hero for phase 4, "How to use a gift card" block</span></label></li>
-<li class="cbx"><label><input type="checkbox" data-k="s5"><span>Mon 11 Jan: take down the Christmas banner and hero, keep the collection, gift card and blog post live all year</span></label></li>
+<li class="cbx"><label><input type="checkbox" data-k="s5"><span>Mon 11 Jan: take down the Christmas banner and hero. Keep the gifts page, gift card and blog post live all year</span></label></li>
 </ul>
 <h3>Needs Pyramid to confirm</h3>
 <ul>
-<li class="cbx"><label><input type="checkbox" data-k="s6"><span>Who makes the site changes, and whether they can be scheduled in the Shopify theme</span></label></li>
-<li class="cbx"><label><input type="checkbox" data-k="s7"><span>Whether the bike finder can be placed on a collection page</span></label></li>
-<li class="cbx"><label><input type="checkbox" data-k="s8"><span>Which universal products join "Gifts for any rider", and that they're in stock</span></label></li>
-<li class="cbx"><label><input type="checkbox" data-k="s9"><span>Whether cart add-ons are available in the current theme</span></label></li>
+<li class="cbx"><label><input type="checkbox" data-k="s6"><span>The last order date and the cut-off time</span></label></li>
+<li class="cbx"><label><input type="checkbox" data-k="s7"><span>Who makes the banner and hero changes, and whether they can be scheduled in the Shopify theme</span></label></li>
+<li class="cbx"><label><input type="checkbox" data-k="s8"><span>Whether cart add-ons are available in the current theme</span></label></li>
+<li class="cbx"><label><input type="checkbox" data-k="s9"><span>Whether to redirect last year's "Pyramid's Christmas List" collection to the gifts page. James recommends yes</span></label></li>
+<li class="cbx"><label><input type="checkbox" data-k="s10"><span>That the gift card is excluded from discount codes, and that site search finds it</span></label></li>
 </ul></div></section>
 <section id="andy"><div class="k">Handover for Andy</div><h2>Social posts and ads</h2><div class="md"><p>Andy schedules ten organic posts and four Meta ads for Christmas. <strong>Nothing is scheduled until the campaign is approved.</strong> Everything below can be loaded as drafts in the meantime. The gifts page that most posts link to is already live.</p>
 <h3>How to use this page</h3>
